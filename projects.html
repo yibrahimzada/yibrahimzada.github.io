@@ -17,7 +17,7 @@
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a class="active" href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="projects.html">Projects</a></li>
             </ul>
         </nav>
     </header>
@@ -32,7 +32,9 @@
                 <div class="card-grid project-grid">
                     <article class="info-card project-card">
                         <div class="project-image">
-                            <img src="images/project1.jpeg" alt="Electronics project demonstrating logic gates">
+                            <a class="project-preview" href="images/project1.jpeg" aria-label="Preview image: Electronics Project: Logic Gates">
+                                <img src="images/project1.jpeg" alt="Electronics project demonstrating logic gates">
+                            </a>
                         </div>
                         <div class="project-card-content">
                             <h2>Electronics Project: Logic Gates</h2>
@@ -41,7 +43,9 @@
                     </article>
                     <article class="info-card project-card">
                         <div class="project-image">
-                            <img src="images/project2.jpeg" alt="Hour of AI educational initiative">
+                            <a class="project-preview" href="images/project2.jpeg" aria-label="Preview image: Hour of AI">
+                                <img src="images/project2.jpeg" alt="Hour of AI educational initiative">
+                            </a>
                         </div>
                         <div class="project-card-content">
                             <h2>Hour of AI</h2>
@@ -50,7 +54,9 @@
                     </article>
                     <article class="info-card project-card">
                         <div class="project-image">
-                            <img src="images/project3.jpeg" alt="Robotics project featuring a line-following robot">
+                            <a class="project-preview" href="images/project3.jpeg" aria-label="Preview image: Robotics Project: Line Follower">
+                                <img src="images/project3.jpeg" alt="Robotics project featuring a line-following robot">
+                            </a>
                         </div>
                         <div class="project-card-content">
                             <h2>Robotics Project: Line Follower</h2>
@@ -60,11 +66,16 @@
                 </div>
             </div>
         </section>
+        <dialog class="project-lightbox" id="project-lightbox" aria-labelledby="lightbox-caption">
+            <button class="lightbox-close" type="button" aria-label="Close image preview">&times;</button>
+            <img class="lightbox-image" alt="">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </dialog>
     </main>
 
     <footer class="site-footer">
         <div class="container footer-content">
-            <p>&copy; 2026 Yusif Ibrahimzada</p>
+            <p>&copy; <span data-current-year>2026</span> Yusif Ibrahimzada</p>
             <span class="github-placeholder" aria-label="GitHub profile link placeholder; no URL provided">
                 <span class="github-mark" aria-hidden="true">GH</span>
                 GitHub profile
@@ -76,5 +87,6 @@
             </nav>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
