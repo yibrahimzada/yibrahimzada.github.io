@@ -1,44 +1,28 @@
-# Yusif Ibrahimzada — Personal Portfolio
+# Yusif Ibrahimzada – Personal Portfolio
 
-A responsive personal portfolio introducing Yusif Ibrahimzada and presenting his background, interests, and selected projects.
+## About the Project
 
-## Technologies
+This website was created as part of my SITE 1101 course at ADA University. Its main purpose is to introduce myself, share my academic journey, highlight my achievements, and showcase projects I have worked on.
 
-- **HTML** — page structure and content
-- **CSS** — shared visual design, responsive layouts, and hover/motion effects
-- **JavaScript** — `script.js` updates the active navigation item and footer year, adds a back-to-top control, and opens project images in a lightbox.
+## About Me
 
-## Website structure
+My name is Yusif Ibrahimzada, and I am currently studying Computer Engineering at ADA University.
 
-```text
-.
-├── index.html          # Home page and introduction
-├── about.html          # Education, achievements, activities, and interests
-├── projects.html       # Project cards and descriptions
-├── style.css           # Shared styles for all pages
-├── script.js           # JavaScript entry file
-└── images/
-    ├── profile.jpeg
-    ├── project1.jpeg
-    ├── project2.jpeg
-    └── project3.jpeg
-```
+I have a strong interest in electronics, physics, computer systems, and technology. I enjoy learning new concepts, exploring different areas of engineering, and developing my practical skills through projects and educational activities.
 
-## Run locally
+## Website Sections
 
-Open `index.html` in a browser, or serve the project directory locally. For example, with Python 3 installed, run this from the repository root:
+### Home
+The homepage provides a brief introduction about me, my interests, and selected projects.
 
-```sh
-python -m http.server 8000
-```
+### About
+This section presents my educational background, academic achievements, extracurricular activities, and personal interests.
 
-Then visit [http://localhost:8000](http://localhost:8000).
+### Projects
+This section showcases three projects:
 
-## GitHub Pages deployment
-
-This portfolio is published on GitHub Pages as a user site. To configure or verify publishing, open the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and the root folder (`/(root)`), and save. The site files are served from the repository root.
-
-## Links
-
-- **Live website:** [https://yibrahimzada.github.io/](https://yibrahimzada.github.io/)
-- **GitHub repository:** [https://github.com/yibrahimzada/yibrahimzada.github.io](https://github.com/yibrahimzada/yibrahimzada.github.io)
+- **Electronics Project: Logic Gates** – An electronics project exploring fundamental logic gates and their role in digital circuits.
+- **Hour of AI** – An educational initiative where I helped teach students about artificial intelligence and basic technology concepts, including in places with limited educational opportunities.
+- **Robotics Project: Line Follower** – A robotics project focused on a robot that detects and follows a predefined path.
+## Author
+Yusif Ibrahimzada
